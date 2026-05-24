@@ -1,2 +1,2 @@
-# hello-man
-First test hands on
+# hello-man project
+First test hands on, branching & merging
